@@ -1,0 +1,56 @@
+Issue Id,Issue Type,Summary,Description,Priority,Story Points,Parent,Labels,Sprint
+1,Epic,Slot Scheduling & Booking,"Hosts publish availability; guests browse, book and receive invites.",High,,,,
+2,Epic,Outline Submission & Review,Guests submit structured outlines; hosts moderate them; UI works on mobile.,High,,,,
+3,Epic,Production Notes,Producers compile approved outlines into timestamped PDF production sheets.,High,,,,
+4,Story,Publish open interview slots,"As a Show Host, I want to publish open time slots with date, time and duration, so that guests can book them.
+
+Acceptance criteria: Slot appears on guest calendar within 5 s; blocked dates cannot be published.
+Requirement: FR-002",High,5,1,FR-002,Sprint 1
+5,Story,Browse available slots,"As a Podcast Guest, I want to browse the available slots, so that I can choose a convenient time.
+
+Acceptance criteria: Only unbooked, future slots are listed; list loads in under 2 s.
+Requirement: FR-001, FR-002",High,3,1,FR-001_FR-002,Sprint 1
+6,Story,Book an interview slot,"As a Podcast Guest, I want to book a slot, so that my interview time is reserved.
+
+Acceptance criteria: Slot marked booked and removed from pool; a concurrent booking of the same slot is rejected with a message.
+Requirement: FR-001",High,5,1,FR-001,Sprint 1
+7,Story,Send calendar invite on booking,"As a Show Host and Podcast Guest, I want a calendar invite with a meeting link after booking, so that we both have the session on our calendars.
+
+Acceptance criteria: Both parties receive an invite with a valid link within 2 minutes; one retry on failure.
+Requirement: FR-003",High,5,1,FR-003,Sprint 1
+8,Story,Submit discussion outline,"As a Podcast Guest, I want to submit structured bullet points for discussion topics, so that the host can prepare.
+
+Acceptance criteria: Outline saved and attached to the episode board.
+Requirement: FR-001",High,5,2,FR-001,Sprint 2
+9,Story,Attach biography link and headshot,"As a Podcast Guest, I want to optionally attach a biography link and headshot, so that the host can introduce me properly.
+
+Acceptance criteria: Malformed links show a validation warning; valid items shown on the episode board.
+Requirement: FR-004",Medium,3,2,FR-004,Sprint 2
+10,Story,"Approve, revise or reject outline","As a Show Host, I want to approve, request revisions on or reject an outline, so that I keep editorial control.
+
+Acceptance criteria: Status changes to Approved / Revision Requested / Rejected.
+Requirement: FR-005",High,5,2,FR-005,Sprint 2
+11,Story,Notify guest of outline decision,"As a Podcast Guest, I want to be notified of my outline's status, so that I can act on feedback quickly.
+
+Acceptance criteria: Guest notified within 1 minute of a status change.
+Requirement: FR-005",Medium,2,2,FR-005,Sprint 2
+12,Story,Mobile-friendly booking and submission UI,"As a Podcast Guest on a phone, I want to book and submit an outline quickly, so that I can do it on the go.
+
+Acceptance criteria: Usability test: 10 users average under 3 minutes without help.
+Requirement: NFR-002",Medium,5,2,NFR-002,Sprint 2
+13,Story,Generate PDF production sheet,"As a Producer, I want approved outlines compiled into a formatted PDF production sheet, so that I can run the episode.
+
+Acceptance criteria: PDF generated in under 1 second under simulated peak load.
+Requirement: NFR-001",High,8,3,NFR-001,Sprint 3
+14,Story,Timestamped run-of-show notes,"As a Producer, I want timestamped run-of-show notes in the sheet, so that the recording stays on schedule.
+
+Acceptance criteria: Each topic has a start time derived from the booked slot duration.
+Requirement: NFR-001",Medium,5,3,NFR-001,Sprint 3
+15,Story,"Edit, block or remove slots","As a Show Host, I want to edit, block or remove published slots, so that I can handle schedule changes.
+
+Acceptance criteria: Changes reflect on the guest calendar within 5 s; booked guests are notified.
+Requirement: FR-002",Medium,3,1,FR-002,Sprint 3
+16,Story,Reschedule or cancel a booking,"As a Podcast Guest, I want to reschedule or cancel my booking, so that I can handle conflicts.
+
+Acceptance criteria: Freed slot returns to the pool; updated invites sent.
+Requirement: FR-001",Low,3,1,FR-001,Sprint 3
